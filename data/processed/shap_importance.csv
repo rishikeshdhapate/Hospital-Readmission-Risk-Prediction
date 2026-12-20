@@ -1,0 +1,212 @@
+feature,label,mean_abs_shap
+number_inpatient,Prior Inpatient Visits (1y),0.11468967711820986
+discharge_group_Home,Discharge: Home,0.10377773594862755
+inpatient_visit_ratio,Inpatient Share of Prior Visits,0.09852964347825223
+discharge_group_SNF_Rehab_LTC,Discharge: SNF/Rehab/LTC,0.07197534861732431
+payer_code_Unknown,Payer Code Unknown,0.059965253998914184
+total_prior_visits,Total Prior Visits (1y),0.05851510797066428
+number_diagnoses,Number of Diagnoses,0.05455214842581767
+diag_1_group_Circulatory,Diag 1 Group Circulatory,0.05032176894285706
+age_midpoint,Age (midpoint yrs),0.04003448941151985
+n_diabetes_meds_active,Active Diabetes Meds,0.03855044356936215
+num_medications,Number of Medications,0.03632252862829827
+time_in_hospital,Length of Stay (days),0.03319894965960683
+discharge_disposition_id_cat_1,Discharge ID: 1,0.0305229251407005
+discharge_disposition_id_cat_22,Discharge ID: 22,0.02861272131785861
+procs_per_day,Procedures per Day,0.026898242426962014
+age_[50-60),Age [50-60),0.026240700897767703
+num_lab_procedures,Lab Procedures Count,0.024706487187945922
+labs_per_day,Lab Procedures per Day,0.024387492146679842
+total_clinical_intensity,Clinical Intensity Score,0.02361869025319516
+diag_per_day,Diagnoses per Day,0.022326246539533953
+diag_1_group_Respiratory,Diag 1 Group Respiratory,0.021403743052576866
+log_number_inpatient,Prior Inpatient Visits (log),0.02051994309805909
+meds_per_day,Medications per Day,0.020323671093722625
+log_total_prior_visits,Total Prior Visits (log),0.020052340173503786
+diag_2_group_Diabetes,Diag 2 Group Diabetes,0.019158424853346304
+discharge_group_ShortTermHospital_Transfer,Discharge: Short-Term Transfer,0.013910274160109799
+medical_specialty_Cardiology,Medical Specialty Cardiology,0.013425785599879614
+emergency_visit_ratio,ED Share of Prior Visits,0.013081364675401016
+number_emergency,Prior ED Visits (1y),0.012636403988395783
+n_diabetes_meds_down,Diabetes Meds Decreased,0.012581381127672419
+insulin_adjusted,Insulin Dose Adjusted,0.01214353546932973
+admission_source_id_cat_1,Admission Source ID: 1,0.01152588392437073
+diag_1_group_Musculoskeletal,Diag 1 Group Musculoskeletal,0.01103473196828779
+a1c_tested,HbA1c Tested,0.011018103189685761
+diag_2_group_Neoplasms,Diag 2 Group Neoplasms,0.010710319856090576
+diag_2_group_Respiratory,Diag 2 Group Respiratory,0.010082878110220472
+has_primary_diabetes_dx,Has Primary Diabetes Dx,0.009613162449378375
+metformin_No,Metformin No,0.009487409011701236
+diabetes_med_flag,On Any Diabetes Med,0.00918057678541471
+number_outpatient,Prior Outpatient Visits (1y),0.00892681903695282
+medical_specialty_Orthopedics-Reconstructive,Medical Specialty Orthopedics-Reconstructive,0.008881383954669673
+diag_3_group_Genitourinary,Diag 3 Group Genitourinary,0.008549795125128469
+n_oral_diabetes_meds,Oral Diabetes Meds,0.008527938575548745
+admission_source_id_cat_17,Admission Source ID: 17,0.008102582598817465
+insulin_active,On Insulin,0.007946140938344266
+n_distinct_dx_groups,N Distinct Dx Groups,0.007937100415736793
+multiple_prior_inpatient,2+ Prior Inpatient Visits,0.0074884417881582645
+diag_3_group_Respiratory,Diag 3 Group Respiratory,0.007031511724459746
+medical_specialty_Unknown,Medical Specialty Unknown,0.007000646989984006
+discharge_group_HomeHealth,Discharge: Home Health,0.006989064175481359
+gender_Female,Gender Female,0.006674141516295273
+diag_1_group_Injury,Diag 1 Group Injury,0.006671977120203859
+num_procedures,Non-Lab Procedures Count,0.006555845598553414
+age_[70-80),Age [70-80),0.006463121834796059
+discharge_disposition_id_cat_3,Discharge ID: 3,0.006413595886459907
+discharge_disposition_id_cat_5,Discharge ID: 5,0.006055436729329212
+insulin_Down,Insulin Down,0.005657444717833702
+n_diabetes_meds_changed,Diabetes Meds Adjusted,0.005561513914500211
+glimepiride_Steady,Glimepiride Steady,0.00553881668346486
+discharge_disposition_id_cat_23,Discharge ID: 23,0.005419340350680862
+has_circulatory_dx,Has Circulatory Dx,0.005272668645868217
+diag_3_group_Other,Diag 3 Group Other,0.005261418170386361
+metformin_Steady,Metformin Steady,0.005224277047276901
+medical_specialty_Nephrology,Medical Specialty Nephrology,0.004992008044392551
+admission_type_group_Urgent,Admission Type Group Urgent,0.004811993493955901
+discharge_disposition_id_cat_6,Discharge ID: 6,0.004557596915419097
+diag_3_group_Diabetes,Diag 3 Group Diabetes,0.004529388306238501
+diag_1_group_Other,Diag 1 Group Other,0.0044215279350933185
+a1c_high,HbA1c > 7%,0.004390340392844389
+has_prior_inpatient,Any Prior Inpatient Visit,0.004301479108593306
+admission_type_id_cat_5,Admission Type ID: 5,0.004292232980582517
+insulin_No,Insulin No,0.00421343943787927
+medical_specialty_Family/GeneralPractice,Medical Specialty Family/Generalpractice,0.004212906291767771
+A1Cresult_Not measured,A1Cresult Not Measured,0.004054089788355682
+admission_type_group_Emergency,Admission Type Group Emergency,0.004006444038747528
+admission_source_group_EmergencyRoom,Admission Source Group Emergencyroom,0.003971026197645859
+discharge_disposition_id_cat_18,Discharge ID: 18,0.00389567826312761
+medical_specialty_ObstetricsandGynecology,Medical Specialty Obstetricsandgynecology,0.0036615402080012677
+diag_3_group_External/Supplemental,Diag 3 Group External/Supplemental,0.003654911501478953
+glipizide_No,Glipizide No,0.003603129751905177
+discharge_disposition_id_cat_infrequent_sklearn,Discharge ID: sklearn,0.0033600183355131166
+medical_specialty_Emergency/Trauma,Medical Specialty Emergency/Trauma,0.003297942536206717
+diag_3_group_Neoplasms,Diag 3 Group Neoplasms,0.00323700245051631
+admission_type_id_cat_1,Admission Type ID: 1,0.003192079186653811
+discharge_disposition_id_cat_25,Discharge ID: 25,0.0031020455693683132
+age_[80-90),Age [80-90),0.003042198052018195
+race_Caucasian,Race Caucasian,0.0030413392616769125
+diag_1_group_Diabetes,Diag 1 Group Diabetes,0.003029497579703623
+diag_1_group_External/Supplemental,Diag 1 Group External/Supplemental,0.0030205742701233888
+diag_1_group_Neoplasms,Diag 1 Group Neoplasms,0.0029674757903792918
+payer_code_HM,Payer Code Hm,0.0028262867610468726
+payer_code_CM,Payer Code Cm,0.002823388495407879
+admission_type_group_Elective,Admission Type Group Elective,0.0027167351918147642
+metformin_Up,Metformin Up,0.0026920232117544057
+medical_specialty_Surgery-Cardiovascular/Thoracic,Medical Specialty Surgery-Cardiovascular/Thoracic,0.002651693658692995
+gender_Male,Gender Male,0.00261448077967989
+admission_source_group_Referral,Admission Source Group Referral,0.00260557970302232
+has_prior_emergency,Has Prior Emergency,0.0025865522735845736
+admission_source_id_cat_7,Admission Source ID: 7,0.002533431751340875
+medical_specialty_Orthopedics,Medical Specialty Orthopedics,0.002504170283978524
+glipizide_Steady,Glipizide Steady,0.0024145243897870762
+glyburide_No,Glyburide No,0.002375198189539575
+diag_3_group_Circulatory,Diag 3 Group Circulatory,0.0023745157502285934
+diag_1_group_Digestive,Diag 1 Group Digestive,0.0023734970236053707
+payer_code_MC,Payer Code Mc,0.00235263686589713
+diag_2_group_Digestive,Diag 2 Group Digestive,0.0022611591760350156
+race_AfricanAmerican,Race Africanamerican,0.0021726139743114574
+medical_specialty_InternalMedicine,Medical Specialty Internalmedicine,0.002055921960958711
+admission_source_id_cat_4,Admission Source ID: 4,0.0020177209467356692
+payer_code_CP,Payer Code Cp,0.001986076786077777
+payer_code_BC,Payer Code Bc,0.001904399469162462
+glimepiride_No,Glimepiride No,0.0017796539809531078
+discharge_disposition_id_cat_4,Discharge ID: 4,0.0017356645992569362
+age_[20-30),Age [20-30),0.0017208038257853476
+admission_type_id_cat_2,Admission Type ID: 2,0.0016304808339465907
+diabetesMed_No,Diabetesmed No,0.0016204797993009006
+discharge_disposition_id_cat_2,Discharge ID: 2,0.0015707725795198221
+admission_source_group_Transfer,Admission Source Group Transfer,0.0015617790082926265
+medical_specialty_infrequent_sklearn,Medical Specialty Infrequent Sklearn,0.0015597300943924616
+medical_specialty_Surgery-General,Medical Specialty Surgery-General,0.0015549547313513676
+diag_2_group_Circulatory,Diag 2 Group Circulatory,0.0015169107047174654
+payer_code_OG,Payer Code Og,0.001470828603636121
+admission_type_id_cat_6,Admission Type ID: 6,0.0013425823885735773
+medical_specialty_Oncology,Medical Specialty Oncology,0.0012499822642816519
+admission_source_group_Unknown,Admission Source Group Unknown,0.001202910424302191
+diag_2_group_Genitourinary,Diag 2 Group Genitourinary,0.0011731317478219491
+insulin_Steady,Insulin Steady,0.0011539055961271101
+diag_2_group_Other,Diag 2 Group Other,0.0011376360183381336
+admission_source_id_cat_5,Admission Source ID: 5,0.0010780093603285083
+age_[30-40),Age [30-40),0.0010731962441450588
+diag_1_group_Genitourinary,Diag 1 Group Genitourinary,0.001067506577795139
+a1c_very_high,A1C Very High,0.0010268517314925602
+glu_high,Glucose > 200,0.00100770402173153
+admission_type_id_cat_3,Admission Type ID: 3,0.0009881000800740602
+med_change_flag,Any Med Changed,0.0009702138117701619
+A1Cresult_Norm,A1Cresult Norm,0.0009581911838485303
+race_Other,Race Other,0.0009364575122421206
+payer_code_MD,Payer Code Md,0.0009178066145919567
+diabetesMed_Yes,Diabetesmed Yes,0.000892575984965565
+diag_3_group_Injury,Diag 3 Group Injury,0.0008900517159784509
+age_[60-70),Age [60-70),0.0008434425037876462
+glyburide_Down,Glyburide Down,0.0008010754650700055
+metformin_Down,Metformin Down,0.0007863152185458414
+diag_3_group_Digestive,Diag 3 Group Digestive,0.0007614694378925088
+change_Ch,Change Ch,0.0007431337390959403
+medical_specialty_Surgery-Vascular,Medical Specialty Surgery-Vascular,0.0007262287144028298
+medical_specialty_Psychiatry,Medical Specialty Psychiatry,0.0007257712715203988
+payer_code_SP,Payer Code Sp,0.0006928802142939647
+admission_type_group_Unknown,Admission Type Group Unknown,0.0006844743615563439
+admission_source_id_cat_2,Admission Source ID: 2,0.0006838719958156711
+rosiglitazone_No,Rosiglitazone No,0.0006718547976980095
+insulin_Up,Insulin Up,0.0006620551018374898
+race_Unknown,Race Unknown,0.0006617636764368782
+discharge_group_LeftAMA,Discharge: Left AMA,0.0006394765821864565
+admission_source_id_cat_6,Admission Source ID: 6,0.0005215208667095016
+glyburide_Steady,Glyburide Steady,0.0005173978262201707
+admission_source_id_cat_infrequent_sklearn,Admission Source ID: sklearn,0.0004985043169142407
+age_[40-50),Age [40-50),0.00042579081552232
+n_diabetes_meds_up,Diabetes Meds Increased,0.0004218803571323116
+glu_tested,Glucose Serum Tested,0.00041743514740680564
+diag_3_group_Unknown,Diag 3 Group Unknown,0.0004063033820917408
+race_Hispanic,Race Hispanic,0.0003961506595564023
+glipizide_Up,Glipizide Up,0.0003912596005779088
+change_No,Change No,0.0003409327573018028
+rosiglitazone_Steady,Rosiglitazone Steady,0.0003335252812937065
+diag_2_group_External/Supplemental,Diag 2 Group External/Supplemental,0.0003043083461956494
+payer_code_UN,Payer Code Un,0.0002996506876657128
+glipizide_Down,Glipizide Down,0.0002948190329948399
+pioglitazone_No,Pioglitazone No,0.00029247537275210955
+repaglinide_No,Repaglinide No,0.0002837475670966825
+discharge_group_Unknown,Discharge Group Unknown,0.00027994532954681153
+age_[90-100),Age [90-100),0.00027564236956991426
+A1Cresult_>8,A1Cresult >8,0.0002617801664192945
+repaglinide_Steady,Repaglinide Steady,0.00025418678369560396
+discharge_group_infrequent_sklearn,Discharge Group Infrequent Sklearn,0.0002443421451475414
+medical_specialty_Radiologist,Medical Specialty Radiologist,0.00022375997553066582
+glu_very_high,Glu Very High,0.00021495231664728988
+A1Cresult_>7,A1Cresult >7,0.00021432246189887098
+max_glu_serum_>200,Max Glu Serum >200,0.0001697894720951953
+discharge_disposition_id_cat_7,Discharge ID: 7,0.00014744420982075492
+diag_3_group_Musculoskeletal,Diag 3 Group Musculoskeletal,0.00013491570035080902
+max_glu_serum_>300,Max Glu Serum >300,0.00011491225879576776
+diag_2_group_Injury,Diag 2 Group Injury,0.00010665075078079538
+max_glu_serum_Norm,Max Glu Serum Norm,9.656272251893509e-05
+medical_specialty_Pediatrics,Medical Specialty Pediatrics,8.995053939231783e-05
+medical_specialty_PhysicalMedicineandRehabilitation,Medical Specialty Physicalmedicineandrehabilitation,8.583501159925096e-05
+admission_type_id_cat_8,Admission Type ID: 8,7.086168198634512e-05
+pioglitazone_Steady,Pioglitazone Steady,6.632271804726022e-05
+medical_specialty_Gastroenterology,Medical Specialty Gastroenterology,6.587618469573995e-05
+max_glu_serum_Not measured,Max Glu Serum Not Measured,4.452352749236944e-05
+medical_specialty_Urology,Medical Specialty Urology,3.4744458688623445e-05
+race_Asian,Race Asian,0.0
+age_[10-20),Age [10-20),0.0
+payer_code_DM,Payer Code Dm,0.0
+payer_code_PO,Payer Code Po,0.0
+payer_code_infrequent_sklearn,Payer Code Infrequent Sklearn,0.0
+age_infrequent_sklearn,Age Infrequent Sklearn,0.0
+diag_1_group_infrequent_sklearn,Diag 1 Group Infrequent Sklearn,0.0
+glyburide_Up,Glyburide Up,0.0
+glimepiride_Up,Glimepiride Up,0.0
+glimepiride_infrequent_sklearn,Glimepiride Infrequent Sklearn,0.0
+rosiglitazone_infrequent_sklearn,Rosiglitazone Infrequent Sklearn,0.0
+medical_specialty_Surgery-Neuro,Medical Specialty Surgery-Neuro,0.0
+medical_specialty_Pulmonology,Medical Specialty Pulmonology,0.0
+repaglinide_infrequent_sklearn,Repaglinide Infrequent Sklearn,0.0
+pioglitazone_infrequent_sklearn,Pioglitazone Infrequent Sklearn,0.0
+diag_2_group_Musculoskeletal,Diag 2 Group Musculoskeletal,0.0
+admission_type_group_infrequent_sklearn,Admission Type Group Infrequent Sklearn,0.0
+diag_2_group_Unknown,Diag 2 Group Unknown,0.0
+admission_type_id_cat_infrequent_sklearn,Admission Type ID: sklearn,0.0
+admission_source_group_infrequent_sklearn,Admission Source Group Infrequent Sklearn,0.0

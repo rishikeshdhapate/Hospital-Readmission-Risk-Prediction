@@ -1,0 +1,618 @@
+{
+  "best_model": "lightgbm_tuned",
+  "calibration_method": "none",
+  "split": {
+    "strategy": "GroupShuffleSplit (80/20) + StratifiedGroupKFold(5) on patient_nbr",
+    "patient_overlap_train_test": 0,
+    "patient_overlap_cv_folds": 0,
+    "train_encounters": 79567,
+    "train_patients": 55989,
+    "train_positive_rate": 0.114,
+    "test_encounters": 19773,
+    "test_patients": 13998,
+    "test_positive_rate": 0.1135
+  },
+  "n_engineered_transformed_features": 211,
+  "tuning_summary": {
+    "method": "RandomizedSearchCV (StratifiedGroupKFold on patient_nbr)",
+    "scoring": "average_precision (PR-AUC)",
+    "n_iter": 18,
+    "best_cv_pr_auc": 0.233,
+    "best_params": {
+      "colsample_bytree": 0.6734,
+      "learning_rate": 0.0287,
+      "max_depth": 5,
+      "min_child_samples": 48,
+      "n_estimators": 537,
+      "num_leaves": 47,
+      "reg_alpha": 1.0394,
+      "reg_lambda": 3.7009,
+      "subsample": 0.9329
+    },
+    "elapsed_sec": 261.4
+  },
+  "calibration_comparison": {
+    "none": {
+      "oof_brier": 0.09584,
+      "oof_ece": 0.00189,
+      "test_brier": 0.09471,
+      "test_ece": 0.00554,
+      "test_roc_auc": 0.6823,
+      "test_pr_auc": 0.2484
+    },
+    "sigmoid": {
+      "oof_brier": 0.09585,
+      "oof_ece": 0.00171,
+      "test_brier": 0.0947,
+      "test_ece": 0.00534,
+      "test_roc_auc": 0.6823,
+      "test_pr_auc": 0.2484
+    },
+    "isotonic": {
+      "oof_brier": 0.09591,
+      "oof_ece": 0.00249,
+      "test_brier": 0.09466,
+      "test_ece": 0.00477,
+      "test_roc_auc": 0.6825,
+      "test_pr_auc": 0.241
+    }
+  },
+  "cv_results": {
+    "dummy_prior": {
+      "cv_roc_auc_mean": 0.5,
+      "cv_roc_auc_std": 0.0,
+      "cv_pr_auc_mean": 0.114,
+      "cv_pr_auc_std": 0.0,
+      "cv_brier_mean": 0.101,
+      "cv_ece_mean": 0.0,
+      "elapsed_sec": 6.8
+    },
+    "logistic_regression": {
+      "cv_roc_auc_mean": 0.6631,
+      "cv_roc_auc_std": 0.0054,
+      "cv_pr_auc_mean": 0.2113,
+      "cv_pr_auc_std": 0.0095,
+      "cv_brier_mean": 0.2261,
+      "cv_ece_mean": 0.3506,
+      "elapsed_sec": 24.2
+    },
+    "logistic_smote": {
+      "cv_roc_auc_mean": 0.657,
+      "cv_roc_auc_std": 0.0052,
+      "cv_pr_auc_mean": 0.2085,
+      "cv_pr_auc_std": 0.0089,
+      "cv_brier_mean": 0.1181,
+      "cv_ece_mean": 0.1328,
+      "elapsed_sec": 28.0
+    },
+    "random_forest": {
+      "cv_roc_auc_mean": 0.6675,
+      "cv_roc_auc_std": 0.0039,
+      "cv_pr_auc_mean": 0.2158,
+      "cv_pr_auc_std": 0.0082,
+      "cv_brier_mean": 0.2056,
+      "cv_ece_mean": 0.325,
+      "elapsed_sec": 42.7
+    },
+    "lightgbm": {
+      "cv_roc_auc_mean": 0.6733,
+      "cv_roc_auc_std": 0.0057,
+      "cv_pr_auc_mean": 0.2306,
+      "cv_pr_auc_std": 0.0072,
+      "cv_brier_mean": 0.096,
+      "cv_ece_mean": 0.0067,
+      "elapsed_sec": 14.9
+    },
+    "lightgbm_weighted": {
+      "cv_roc_auc_mean": 0.6715,
+      "cv_roc_auc_std": 0.0062,
+      "cv_pr_auc_mean": 0.2266,
+      "cv_pr_auc_std": 0.0068,
+      "cv_brier_mean": 0.2061,
+      "cv_ece_mean": 0.3177,
+      "elapsed_sec": 13.9
+    },
+    "xgboost": {
+      "cv_roc_auc_mean": 0.6732,
+      "cv_roc_auc_std": 0.0054,
+      "cv_pr_auc_mean": 0.2272,
+      "cv_pr_auc_std": 0.0096,
+      "cv_brier_mean": 0.0961,
+      "cv_ece_mean": 0.0065,
+      "elapsed_sec": 30.0
+    },
+    "xgboost_weighted": {
+      "cv_roc_auc_mean": 0.6734,
+      "cv_roc_auc_std": 0.0057,
+      "cv_pr_auc_mean": 0.2276,
+      "cv_pr_auc_std": 0.0087,
+      "cv_brier_mean": 0.2174,
+      "cv_ece_mean": 0.339,
+      "elapsed_sec": 29.7
+    },
+    "lightgbm_tuned": {
+      "cv_roc_auc_mean": 0.675,
+      "cv_roc_auc_std": 0.0055,
+      "cv_pr_auc_mean": 0.233,
+      "cv_pr_auc_std": 0.0063,
+      "cv_brier_mean": 0.0958,
+      "cv_ece_mean": 0.0019,
+      "elapsed_sec": 261.4
+    }
+  },
+  "test_results": {
+    "dummy_prior": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.1135,
+      "brier": 0.1006,
+      "ece": 0.0005,
+      "recall_at_top_10pct": 0.1003,
+      "precision_at_top_10pct": 0.1138,
+      "lift_at_top_10pct": 1.0028,
+      "recall_at_top_15pct": 0.1529,
+      "precision_at_top_15pct": 0.1157,
+      "lift_at_top_15pct": 1.0193,
+      "recall_at_top_20pct": 0.2126,
+      "precision_at_top_20pct": 0.1206,
+      "lift_at_top_20pct": 1.063,
+      "f1_at_youden": 0.0,
+      "recall_at_youden": 0.0,
+      "precision_at_youden": 0.0,
+      "thresholds": {
+        "youden": 0.99,
+        "best_f1": 0.114,
+        "high_risk": 0.114,
+        "medium_risk": 0.114
+      }
+    },
+    "logistic_regression": {
+      "roc_auc": 0.6732,
+      "pr_auc": 0.2227,
+      "brier": 0.2242,
+      "ece": 0.3501,
+      "recall_at_top_10pct": 0.2304,
+      "precision_at_top_10pct": 0.2615,
+      "lift_at_top_10pct": 2.3043,
+      "recall_at_top_15pct": 0.3137,
+      "precision_at_top_15pct": 0.2374,
+      "lift_at_top_15pct": 2.0922,
+      "recall_at_top_20pct": 0.3935,
+      "precision_at_top_20pct": 0.2233,
+      "lift_at_top_20pct": 1.9678,
+      "f1_at_youden": 0.2832,
+      "recall_at_youden": 0.6007,
+      "precision_at_youden": 0.1853,
+      "thresholds": {
+        "youden": 0.491,
+        "best_f1": 0.5687,
+        "high_risk": 0.6147,
+        "medium_risk": 0.4787
+      }
+    },
+    "logistic_smote": {
+      "roc_auc": 0.6675,
+      "pr_auc": 0.2202,
+      "brier": 0.1165,
+      "ece": 0.1325,
+      "recall_at_top_10pct": 0.2357,
+      "precision_at_top_10pct": 0.2676,
+      "lift_at_top_10pct": 2.3578,
+      "recall_at_top_15pct": 0.3151,
+      "precision_at_top_15pct": 0.2384,
+      "lift_at_top_15pct": 2.1011,
+      "recall_at_top_20pct": 0.3797,
+      "precision_at_top_20pct": 0.2155,
+      "lift_at_top_20pct": 1.8987,
+      "f1_at_youden": 0.2756,
+      "recall_at_youden": 0.5477,
+      "precision_at_youden": 0.1841,
+      "thresholds": {
+        "youden": 0.2643,
+        "best_f1": 0.2924,
+        "high_risk": 0.358,
+        "medium_risk": 0.2447
+      }
+    },
+    "random_forest": {
+      "roc_auc": 0.6768,
+      "pr_auc": 0.232,
+      "brier": 0.2056,
+      "ece": 0.3269,
+      "recall_at_top_10pct": 0.2304,
+      "precision_at_top_10pct": 0.2615,
+      "lift_at_top_10pct": 2.3043,
+      "recall_at_top_15pct": 0.3266,
+      "precision_at_top_15pct": 0.2472,
+      "lift_at_top_15pct": 2.1784,
+      "recall_at_top_20pct": 0.3997,
+      "precision_at_top_20pct": 0.2269,
+      "lift_at_top_20pct": 1.999,
+      "f1_at_youden": 0.2696,
+      "recall_at_youden": 0.6961,
+      "precision_at_youden": 0.1671,
+      "thresholds": {
+        "youden": 0.4377,
+        "best_f1": 0.535,
+        "high_risk": 0.5712,
+        "medium_risk": 0.4665
+      }
+    },
+    "lightgbm": {
+      "roc_auc": 0.6807,
+      "pr_auc": 0.2457,
+      "brier": 0.0948,
+      "ece": 0.0063,
+      "recall_at_top_10pct": 0.2567,
+      "precision_at_top_10pct": 0.2914,
+      "lift_at_top_10pct": 2.5672,
+      "recall_at_top_15pct": 0.3342,
+      "precision_at_top_15pct": 0.253,
+      "lift_at_top_15pct": 2.2289,
+      "recall_at_top_20pct": 0.4006,
+      "precision_at_top_20pct": 0.2274,
+      "lift_at_top_20pct": 2.0034,
+      "f1_at_youden": 0.2844,
+      "recall_at_youden": 0.5624,
+      "precision_at_youden": 0.1903,
+      "thresholds": {
+        "youden": 0.1196,
+        "best_f1": 0.1385,
+        "high_risk": 0.1727,
+        "medium_risk": 0.1082
+      }
+    },
+    "lightgbm_weighted": {
+      "roc_auc": 0.6816,
+      "pr_auc": 0.244,
+      "brier": 0.2065,
+      "ece": 0.3219,
+      "recall_at_top_10pct": 0.2553,
+      "precision_at_top_10pct": 0.2898,
+      "lift_at_top_10pct": 2.5539,
+      "recall_at_top_15pct": 0.3333,
+      "precision_at_top_15pct": 0.2523,
+      "lift_at_top_15pct": 2.2229,
+      "recall_at_top_20pct": 0.4024,
+      "precision_at_top_20pct": 0.2284,
+      "lift_at_top_20pct": 2.0123,
+      "f1_at_youden": 0.2827,
+      "recall_at_youden": 0.5789,
+      "precision_at_youden": 0.187,
+      "thresholds": {
+        "youden": 0.4908,
+        "best_f1": 0.5659,
+        "high_risk": 0.6003,
+        "medium_risk": 0.4702
+      }
+    },
+    "xgboost": {
+      "roc_auc": 0.6806,
+      "pr_auc": 0.2409,
+      "brier": 0.0951,
+      "ece": 0.0048,
+      "recall_at_top_10pct": 0.2504,
+      "precision_at_top_10pct": 0.2843,
+      "lift_at_top_10pct": 2.5048,
+      "recall_at_top_15pct": 0.3338,
+      "precision_at_top_15pct": 0.2526,
+      "lift_at_top_15pct": 2.2259,
+      "recall_at_top_20pct": 0.4042,
+      "precision_at_top_20pct": 0.2294,
+      "lift_at_top_20pct": 2.0213,
+      "f1_at_youden": 0.286,
+      "recall_at_youden": 0.5628,
+      "precision_at_youden": 0.1917,
+      "thresholds": {
+        "youden": 0.1202,
+        "best_f1": 0.1408,
+        "high_risk": 0.1716,
+        "medium_risk": 0.1094
+      }
+    },
+    "xgboost_weighted": {
+      "roc_auc": 0.6815,
+      "pr_auc": 0.2414,
+      "brier": 0.2163,
+      "ece": 0.3394,
+      "recall_at_top_10pct": 0.2478,
+      "precision_at_top_10pct": 0.2812,
+      "lift_at_top_10pct": 2.4781,
+      "recall_at_top_15pct": 0.3356,
+      "precision_at_top_15pct": 0.254,
+      "lift_at_top_15pct": 2.2378,
+      "recall_at_top_20pct": 0.4046,
+      "precision_at_top_20pct": 0.2296,
+      "lift_at_top_20pct": 2.0235,
+      "f1_at_youden": 0.2768,
+      "recall_at_youden": 0.6355,
+      "precision_at_youden": 0.177,
+      "thresholds": {
+        "youden": 0.479,
+        "best_f1": 0.555,
+        "high_risk": 0.6063,
+        "medium_risk": 0.4823
+      }
+    },
+    "lightgbm_tuned": {
+      "roc_auc": 0.6823,
+      "pr_auc": 0.2484,
+      "brier": 0.0947,
+      "ece": 0.0055,
+      "recall_at_top_10pct": 0.2558,
+      "precision_at_top_10pct": 0.2903,
+      "lift_at_top_10pct": 2.5583,
+      "recall_at_top_15pct": 0.3365,
+      "precision_at_top_15pct": 0.2546,
+      "lift_at_top_15pct": 2.2437,
+      "recall_at_top_20pct": 0.4046,
+      "precision_at_top_20pct": 0.2296,
+      "lift_at_top_20pct": 2.0235,
+      "f1_at_youden": 0.2914,
+      "recall_at_youden": 0.5316,
+      "precision_at_youden": 0.2007,
+      "thresholds": {
+        "youden": 0.1259,
+        "best_f1": 0.1398,
+        "high_risk": 0.1716,
+        "medium_risk": 0.109
+      }
+    }
+  },
+  "best_model_thresholds": {
+    "youden": 0.1259,
+    "best_f1": 0.1398,
+    "high_risk": 0.1716,
+    "medium_risk": 0.109
+  },
+  "threshold_justification_table": [
+    {
+      "strategy": "Cost ratio 5:1 (FN:FP)",
+      "threshold": 0.1667,
+      "flagged_pct": 16.2,
+      "precision": 0.248,
+      "recall": 0.3538,
+      "f1": 0.2916,
+      "tp": 794,
+      "fp": 2407,
+      "fn": 1450,
+      "tn": 15122,
+      "notes": "Bayes-optimal assuming missed readmission costs 5x an outreach call"
+    },
+    {
+      "strategy": "Cost ratio 10:1 (FN:FP)",
+      "threshold": 0.0909,
+      "flagged_pct": 53.0,
+      "precision": 0.1585,
+      "recall": 0.7406,
+      "f1": 0.2611,
+      "tp": 1662,
+      "fp": 8827,
+      "fn": 582,
+      "tn": 8702,
+      "notes": "Bayes-optimal assuming missed readmission costs 10x an outreach call"
+    },
+    {
+      "strategy": "Cost ratio 15:1 (FN:FP)",
+      "threshold": 0.0625,
+      "flagged_pct": 78.1,
+      "precision": 0.1327,
+      "recall": 0.9131,
+      "f1": 0.2318,
+      "tp": 2049,
+      "fp": 13387,
+      "fn": 195,
+      "tn": 4142,
+      "notes": "Bayes-optimal assuming missed readmission costs 15x an outreach call"
+    },
+    {
+      "strategy": "Cost ratio 20:1 (FN:FP)",
+      "threshold": 0.0476,
+      "flagged_pct": 90.7,
+      "precision": 0.1216,
+      "recall": 0.9715,
+      "f1": 0.2161,
+      "tp": 2180,
+      "fp": 15754,
+      "fn": 64,
+      "tn": 1775,
+      "notes": "Bayes-optimal assuming missed readmission costs 20x an outreach call"
+    },
+    {
+      "strategy": "Recall >= 50%",
+      "threshold": 0.1309,
+      "flagged_pct": 27.9,
+      "precision": 0.2066,
+      "recall": 0.5085,
+      "f1": 0.2938,
+      "tp": 1141,
+      "fp": 4381,
+      "fn": 1103,
+      "tn": 13148,
+      "notes": "Highest threshold guaranteeing at least 50% sensitivity"
+    },
+    {
+      "strategy": "Recall >= 60%",
+      "threshold": 0.1111,
+      "flagged_pct": 38.7,
+      "precision": 0.1783,
+      "recall": 0.6078,
+      "f1": 0.2757,
+      "tp": 1364,
+      "fp": 6288,
+      "fn": 880,
+      "tn": 11241,
+      "notes": "Highest threshold guaranteeing at least 60% sensitivity"
+    },
+    {
+      "strategy": "Recall >= 70%",
+      "threshold": 0.0972,
+      "flagged_pct": 48.1,
+      "precision": 0.1657,
+      "recall": 0.7023,
+      "f1": 0.2682,
+      "tp": 1576,
+      "fp": 7934,
+      "fn": 668,
+      "tn": 9595,
+      "notes": "Highest threshold guaranteeing at least 70% sensitivity"
+    },
+    {
+      "strategy": "Top 15% Capacity (High-Risk Tier)",
+      "threshold": 0.1716,
+      "flagged_pct": 15.0,
+      "precision": 0.2546,
+      "recall": 0.3365,
+      "f1": 0.2898,
+      "tp": 755,
+      "fp": 2211,
+      "fn": 1489,
+      "tn": 15318,
+      "notes": "Matches fixed transitional-care staffing capacity (15% of discharges)"
+    }
+  ],
+  "best_model_metrics_high_risk_tier": {
+    "roc_auc": 0.6823362436111728,
+    "pr_auc": 0.2484214659330473,
+    "brier": 0.09470965517575355,
+    "threshold": 0.1716,
+    "precision": 0.25463743676222594,
+    "recall": 0.33645276292335113,
+    "f1": 0.28988289498944136,
+    "positive_rate_pred": 0.1499519546856825,
+    "specificity": 0.8739232129613783,
+    "tp": 755,
+    "fp": 2210,
+    "tn": 15319,
+    "fn": 1489,
+    "recall_at_top_10pct": 0.2557932263814617,
+    "precision_at_top_10pct": 0.29033889731917045,
+    "lift_at_top_10pct": 2.558320417420658,
+    "recall_at_top_15pct": 0.33645276292335113,
+    "precision_at_top_15pct": 0.25463743676222594,
+    "lift_at_top_15pct": 2.2437370931815925,
+    "recall_at_top_20pct": 0.40463458110516937,
+    "precision_at_top_20pct": 0.22964087000505817,
+    "lift_at_top_20pct": 2.0234799120365485
+  },
+  "best_model_metrics_youden": {
+    "roc_auc": 0.6823362436111728,
+    "pr_auc": 0.2484214659330473,
+    "brier": 0.09470965517575355,
+    "threshold": 0.1259,
+    "precision": 0.20070659488559892,
+    "recall": 0.5316399286987522,
+    "f1": 0.2914020517830972,
+    "positive_rate_pred": 0.30061194558235976,
+    "specificity": 0.7289634320269268,
+    "tp": 1193,
+    "fp": 4751,
+    "tn": 12778,
+    "fn": 1051,
+    "recall_at_top_10pct": 0.2557932263814617,
+    "precision_at_top_10pct": 0.29033889731917045,
+    "lift_at_top_10pct": 2.558320417420658,
+    "recall_at_top_15pct": 0.33645276292335113,
+    "precision_at_top_15pct": 0.25463743676222594,
+    "lift_at_top_15pct": 2.2437370931815925,
+    "recall_at_top_20pct": 0.40463458110516937,
+    "precision_at_top_20pct": 0.22964087000505817,
+    "lift_at_top_20pct": 2.0234799120365485
+  },
+  "default_cost_impact_top15pct": {
+    "patients_targeted": 2966,
+    "outreach_pct": 15.0,
+    "true_readmissions_reached": 755,
+    "recall_captured": 0.33645276292335113,
+    "prevented_readmissions": 188.75,
+    "gross_savings": 2831250.0,
+    "program_cost": 1038100.0,
+    "net_savings": 1793150.0,
+    "roi": 1.7273384067045563,
+    "random_baseline_net_savings": 224171.2790168412,
+    "incremental_savings_vs_random": 1568978.7209831588
+  },
+  "feature_names_sample": [
+    "age_midpoint",
+    "time_in_hospital",
+    "num_lab_procedures",
+    "num_procedures",
+    "num_medications",
+    "number_outpatient",
+    "number_emergency",
+    "number_inpatient",
+    "number_diagnoses",
+    "has_primary_diabetes_dx",
+    "has_circulatory_dx",
+    "n_distinct_dx_groups",
+    "total_prior_visits",
+    "log_total_prior_visits",
+    "log_number_inpatient",
+    "has_prior_inpatient",
+    "has_prior_emergency",
+    "multiple_prior_inpatient",
+    "inpatient_visit_ratio",
+    "emergency_visit_ratio",
+    "meds_per_day",
+    "labs_per_day",
+    "procs_per_day",
+    "diag_per_day",
+    "total_clinical_intensity",
+    "n_diabetes_meds_active",
+    "n_diabetes_meds_changed",
+    "n_diabetes_meds_up",
+    "n_diabetes_meds_down",
+    "insulin_active"
+  ],
+  "top_10_shap_features": [
+    {
+      "feature": "number_inpatient",
+      "label": "Prior Inpatient Visits (1y)",
+      "mean_abs_shap": 0.11468967711820986
+    },
+    {
+      "feature": "discharge_group_Home",
+      "label": "Discharge: Home",
+      "mean_abs_shap": 0.10377773594862755
+    },
+    {
+      "feature": "inpatient_visit_ratio",
+      "label": "Inpatient Share of Prior Visits",
+      "mean_abs_shap": 0.09852964347825223
+    },
+    {
+      "feature": "discharge_group_SNF_Rehab_LTC",
+      "label": "Discharge: SNF/Rehab/LTC",
+      "mean_abs_shap": 0.07197534861732431
+    },
+    {
+      "feature": "payer_code_Unknown",
+      "label": "Payer Code Unknown",
+      "mean_abs_shap": 0.059965253998914184
+    },
+    {
+      "feature": "total_prior_visits",
+      "label": "Total Prior Visits (1y)",
+      "mean_abs_shap": 0.05851510797066428
+    },
+    {
+      "feature": "number_diagnoses",
+      "label": "Number of Diagnoses",
+      "mean_abs_shap": 0.05455214842581767
+    },
+    {
+      "feature": "diag_1_group_Circulatory",
+      "label": "Diag 1 Group Circulatory",
+      "mean_abs_shap": 0.05032176894285706
+    },
+    {
+      "feature": "age_midpoint",
+      "label": "Age (midpoint yrs)",
+      "mean_abs_shap": 0.04003448941151985
+    },
+    {
+      "feature": "n_diabetes_meds_active",
+      "label": "Active Diabetes Meds",
+      "mean_abs_shap": 0.03855044356936215
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "raw_shape": [
+    101766,
+    50
+  ],
+  "cleaned_shape": [
+    99340,
+    51
+  ],
+  "rows_removed_total": 2426,
+  "pct_rows_retained": 97.62,
+  "target_distribution_raw": {
+    "NO": 54864,
+    ">30": 35545,
+    "<30": 11357
+  },
+  "target_distribution_cleaned": {
+    "0_not_readmitted_30d": 88026,
+    "1_readmitted_30d": 11314,
+    "positive_rate_pct": 11.39
+  },
+  "unique_patients_cleaned": 69987,
+  "repeat_patient_count": 16341,
+  "max_encounters_per_patient": 40,
+  "exact_duplicate_rows_after_cleaning": 0,
+  "missingness_before_cleaning": [
+    {
+      "column": "weight",
+      "dtype": "str",
+      "missing_count": 98569,
+      "missing_pct": 96.86,
+      "n_unique": 9
+    },
+    {
+      "column": "medical_specialty",
+      "dtype": "str",
+      "missing_count": 49949,
+      "missing_pct": 49.08,
+      "n_unique": 72
+    },
+    {
+      "column": "payer_code",
+      "dtype": "str",
+      "missing_count": 40256,
+      "missing_pct": 39.56,
+      "n_unique": 17
+    },
+    {
+      "column": "race",
+      "dtype": "str",
+      "missing_count": 2273,
+      "missing_pct": 2.23,
+      "n_unique": 5
+    },
+    {
+      "column": "diag_3",
+      "dtype": "str",
+      "missing_count": 1423,
+      "missing_pct": 1.4,
+      "n_unique": 789
+    },
+    {
+      "column": "diag_2",
+      "dtype": "str",
+      "missing_count": 358,
+      "missing_pct": 0.35,
+      "n_unique": 748
+    },
+    {
+      "column": "diag_1",
+      "dtype": "str",
+      "missing_count": 21,
+      "missing_pct": 0.02,
+      "n_unique": 716
+    }
+  ],
+  "column_signal_audit": [
+    {
+      "column": "payer_code",
+      "missing_pct": 39.66,
+      "n_unique_with_unknown": 18,
+      "top_category": "Unknown",
+      "top_category_pct": 39.66,
+      "readmit_rate_spread_pp_common": 9.65
+    },
+    {
+      "column": "medical_specialty",
+      "missing_pct": 48.94,
+      "n_unique_with_unknown": 73,
+      "top_category": "Unknown",
+      "top_category_pct": 48.94,
+      "readmit_rate_spread_pp_common": 20.76
+    },
+    {
+      "column": "race",
+      "missing_pct": 2.25,
+      "n_unique_with_unknown": 6,
+      "top_category": "Caucasian",
+      "top_category_pct": 74.71,
+      "readmit_rate_spread_pp_common": 3.1
+    },
+    {
+      "column": "max_glu_serum",
+      "missing_pct": 0.0,
+      "n_unique_with_unknown": 4,
+      "top_category": "None",
+      "top_category_pct": 94.81,
+      "readmit_rate_spread_pp_common": 3.75
+    },
+    {
+      "column": "A1Cresult",
+      "missing_pct": 0.0,
+      "n_unique_with_unknown": 4,
+      "top_category": "None",
+      "top_category_pct": 83.05,
+      "readmit_rate_spread_pp_common": 1.91
+    }
+  ],
+  "terminal_discharge_labels": {
+    "11": "Expired",
+    "13": "Hospice / home",
+    "14": "Hospice / medical facility",
+    "19": "Expired at home. Medicaid only, hospice.",
+    "20": "Expired in a medical facility. Medicaid only, hospice.",
+    "21": "Expired, place unknown. Medicaid only, hospice."
+  },
+  "cleaning_steps": [
+    {
+      "step": "load_raw",
+      "rows_before": 101766,
+      "rows_after": 101766,
+      "rows_removed": 0,
+      "cols_before": 50,
+      "cols_after": 50,
+      "details": "Loaded raw dataset with '?' normalized to NaN. Raw target counts: {'NO': 54864, '>30': 35545, '<30': 11357}."
+    },
+    {
+      "step": "create_binary_target",
+      "rows_before": 101766,
+      "rows_after": 101766,
+      "rows_removed": 0,
+      "cols_before": 50,
+      "cols_after": 51,
+      "details": "Created binary target 'readmit_30d' = 1 if readmitted == '<30' else 0 (raw positive rate: 11.16%, 11,357 positives)."
+    },
+    {
+      "step": "remove_death_hospice_discharges",
+      "rows_before": 101766,
+      "rows_after": 99343,
+      "rows_removed": 2423,
+      "cols_before": 51,
+      "cols_after": 51,
+      "details": "Removed discharge_disposition_id in [11, 13, 14, 19, 20, 21] (counts removed: {11: 1642, 13: 399, 14: 372, 19: 8, 20: 2}). Verified labels: {11: 'Expired', 13: 'Hospice / home', 14: 'Hospice / medical facility', 19: 'Expired at home. Medicaid only, hospice.', 20: 'Expired in a medical facility. Medicaid only, hospice.', 21: 'Expired, place unknown. Medicaid only, hospice.'}."
+    },
+    {
+      "step": "remove_invalid_gender",
+      "rows_before": 99343,
+      "rows_after": 99340,
+      "rows_removed": 3,
+      "cols_before": 51,
+      "cols_after": 51,
+      "details": "Removed 3 encounter(s) with missing or 'Unknown/Invalid' gender."
+    },
+    {
+      "step": "drop_low_signal_and_id_columns",
+      "rows_before": 99340,
+      "rows_after": 99340,
+      "rows_removed": 0,
+      "cols_before": 51,
+      "cols_after": 47,
+      "details": "Dropped columns ['encounter_id', 'weight', 'examide', 'citoglipton'] (weight ~97% missing, encounter_id unique ID, examide/citoglipton zero-variance constants). Kept payer_code & medical_specialty with explicit 'Unknown' category; kept patient_nbr strictly for patient-grouped splitting."
+    },
+    {
+      "step": "impute_categorical_unknowns",
+      "rows_before": 99340,
+      "rows_after": 99340,
+      "rows_removed": 0,
+      "cols_before": 47,
+      "cols_after": 47,
+      "details": "Filled missing values in race, payer_code, medical_specialty, diag_1/2/3 with 'Unknown', and missing max_glu_serum / A1Cresult with 'None' (not measured)."
+    },
+    {
+      "step": "clean_age_bins",
+      "rows_before": 99340,
+      "rows_after": 99340,
+      "rows_removed": 0,
+      "cols_before": 47,
+      "cols_after": 48,
+      "details": "Mapped age bins '[0-10)'..'[90-100)' to ordinal integer 'age_midpoint' (5..95) while retaining original 'age' category."
+    }
+  ]
+}
